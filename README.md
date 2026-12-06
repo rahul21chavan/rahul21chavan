@@ -32,7 +32,7 @@ I build data and AI solutions across Generative AI, agentic workflows, retrieval
 - [generative-ai-apps](https://github.com/rahul21chavan/generative-ai-apps): Streamlit experiments, including an ATS resume matcher.
 
 ### Data engineering and SAS modernization
-- [sascode](https://github.com/rahul21chavan/sascode): React + TypeScript SAS-to-Snowflake SQL converter ([live demo](https://sascode.vercel.app)).
+- [sascode](https://github.com/rahul21chavan/sascode): React + TypeScript SAS-to-Snowflake SQL converter.
 - [sas-to-pyspark-agent](https://github.com/rahul21chavan/sas-to-pyspark-agent): SAS-to-PySpark translator combining rule-based parsing with Gemini.
 - [PySparkScriptGen](https://github.com/rahul21chavan/PySparkScriptGen): Gemini-assisted SAS-to-PySpark script conversion.
 - [sas-lineage-extractor](https://github.com/rahul21chavan/sas-lineage-extractor): SAS data lineage extractor with Graphviz diagrams and Excel/PDF export.
