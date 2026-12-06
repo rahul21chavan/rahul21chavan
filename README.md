@@ -33,14 +33,16 @@ I build data and AI solutions across Generative AI, agentic workflows, retrieval
 
 ### Data engineering and SAS modernization
 - [sascode](https://github.com/rahul21chavan/sascode): React + TypeScript SAS-to-Snowflake SQL converter.
-- [sas-to-pyspark-agent](https://github.com/rahul21chavan/sas-to-pyspark-agent): SAS-to-PySpark translator combining rule-based parsing with Gemini.
+- [sas-to-pyspark-agent](https://github.com/rahul21chavan/sas-to-pyspark-agent): SAS-to-PySpark translator combining rule-based parsing with Gemini (tested in CI).
 - [PySparkScriptGen](https://github.com/rahul21chavan/PySparkScriptGen): Gemini-assisted SAS-to-PySpark script conversion.
-- [sas-lineage-extractor](https://github.com/rahul21chavan/sas-lineage-extractor): SAS data lineage extractor with Graphviz diagrams and Excel/PDF export.
+- [sas-lineage-extractor](https://github.com/rahul21chavan/sas-lineage-extractor): SAS data lineage extractor with Graphviz diagrams and Excel/PDF export (tested in CI).
+- [sas-code-extractor](https://github.com/rahul21chavan/sas-code-extractor): splits SAS programs into PROC, DATA-step and macro blocks as JSON.
+- 📝 Case study: [Migrating SAS to PySpark with three small tools](https://rahul21chavan.github.io/case-studies/sas-to-pyspark.html)
 - [data-ai-migration-whitepapers](https://github.com/rahul21chavan/data-ai-migration-whitepapers) and [Agentic-Framework-Docs](https://github.com/rahul21chavan/Agentic-Framework-Docs): whitepapers on SQL/ETL modernization and agent-based SAS-to-Snowflake migration.
 - [data-engineering-projects](https://github.com/rahul21chavan/data-engineering-projects): PySpark ETL pipeline and LLM document analysis notebooks.
 
 ### Learning notes
-[pyspark-practice](https://github.com/rahul21chavan/pyspark-practice) · [langchain-gemini-notebooks](https://github.com/rahul21chavan/langchain-gemini-notebooks) · [neo4j-notes](https://github.com/rahul21chavan/neo4j-notes) · [data-engineering-interview-questions](https://github.com/rahul21chavan/data-engineering-interview-questions) · [agentic-rag-whitepaper](https://github.com/rahul21chavan/agentic-rag-whitepaper)
+[python-pyspark-learning](https://github.com/rahul21chavan/python-pyspark-learning) · [langchain-gemini-notebooks](https://github.com/rahul21chavan/langchain-gemini-notebooks) · [neo4j-notes](https://github.com/rahul21chavan/neo4j-notes) · [data-engineering-interview-questions](https://github.com/rahul21chavan/data-engineering-interview-questions) · [agentic-rag-whitepaper](https://github.com/rahul21chavan/agentic-rag-whitepaper)
 
 ## Engineering principles
 
