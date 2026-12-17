@@ -4,15 +4,15 @@ I build data and AI systems that can be measured, not just demoed: agentic Text-
 
 📍 Mumbai, India · 🌐 [Portfolio](https://rahul21chavan.github.io) · 📄 [Resume](https://github.com/rahul21chavan/RAHUL_CHAVAN_RESUME) · 🏅 [Certifications](https://github.com/rahul21chavan/Certifications)
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?logo=apachespark&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-6E40C9?logo=probot&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langgraph&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-412991?logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-0A7E8C)
 
 ## ⭐ Flagship projects
 
