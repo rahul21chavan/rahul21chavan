@@ -4,6 +4,8 @@ I build data and AI systems that can be measured, not just demoed: agentic Text-
 
 📍 Mumbai, India · 🌐 [Portfolio](https://rahul21chavan.github.io) · 📄 [Resume](https://github.com/rahul21chavan/RAHUL_CHAVAN_RESUME) · 🏅 [Certifications](https://github.com/rahul21chavan/Certifications)
 
+![Profile views](https://komarev.com/ghpvc/?username=rahul21chavan&color=blue)
+
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-6E40C9?logo=probot&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langgraph&logoColor=white)

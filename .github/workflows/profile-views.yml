@@ -1,0 +1,50 @@
+name: Daily profile views
+
+on:
+  schedule:
+    - cron: "37 18 * * *" # 00:07 India time, closes the day that just ended
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/profile-views.yml", ".github/scripts/log_profile_views.py"]
+  pull_request:
+    paths: [".github/workflows/profile-views.yml", ".github/scripts/log_profile_views.py"]
+
+concurrency: profile-views
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 .github/scripts/log_profile_views.py . --check
+
+  log:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      # The log lives on its own branch, so main's history and contributors stay unchanged.
+      - name: Open the log branch
+        run: |
+          if git ls-remote --exit-code origin refs/heads/profile-views; then
+            git fetch origin profile-views
+            git worktree add ../log -B profile-views FETCH_HEAD
+          else
+            git worktree add --orphan -b profile-views ../log
+          fi
+      - run: python3 .github/scripts/log_profile_views.py ../log
+      - name: Save the log
+        working-directory: ../log
+        run: |
+          git add views.csv README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Log profile views"
+          git push origin profile-views
