@@ -27,6 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      issues: write
     steps:
       - uses: actions/checkout@v7
       # The log lives on its own branch, so main's history and contributors stay unchanged.
@@ -48,3 +49,18 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Log profile views"
           git push origin profile-views
+      # Mentioning the owner makes GitHub email them, so no address or password is stored here.
+      - name: Notify by email
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: Daily profile views
+        run: |
+          python3 .github/scripts/log_profile_views.py ../log --message > ../message.md
+          issue=$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&creator=github-actions%5Bbot%5D&per_page=100" \
+            --jq "map(select(.title == \"$TITLE\" and .pull_request == null)) | .[0].number // empty")
+          if [ -z "$issue" ]; then
+            issue=$(gh api "repos/$GITHUB_REPOSITORY/issues" -f title="$TITLE" \
+              -f body="Each night's profile view count is posted here, which sends it by email." --jq .number)
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/issues/$issue/lock" --silent
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/issues/$issue/comments" -F body=@../message.md --jq .html_url

@@ -1,6 +1,9 @@
 """Append the profile view counter's total to a daily log.
 
-Usage: log_profile_views.py LOG_DIR [--check]
+Usage: log_profile_views.py LOG_DIR [--check | --message]
+
+--check only reads the counter. --message only prints the latest day's
+notification from the saved log.
 
 The counter only counts requests that come through GitHub's image proxy, so
 reading it here does not add a view.
@@ -13,7 +16,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-COUNTER_URL = "https://komarev.com/ghpvc/?username=rahul21chavan"
+USERNAME = "rahul21chavan"
+COUNTER_URL = f"https://komarev.com/ghpvc/?username={USERNAME}"
 IST = timezone(timedelta(hours=5, minutes=30))
 FIELDS = ["date", "views", "total"]
 
@@ -64,13 +68,32 @@ def render(rows):
     return "\n".join(lines) + "\n"
 
 
+def message(rows):
+    """The text of the daily notification, for the latest day."""
+    last = rows[-1]
+    day = datetime.fromisoformat(last["date"])
+    lines = [
+        f"@{USERNAME} **{last['views']}** profile views on {day.day} {day:%B %Y}.",
+        "",
+        f"Total so far: {last['total']}",
+    ]
+    if len(rows) > 2:  # the first row is only a part day, so never compare with it
+        lines.append(f"Day before: {rows[-2]['views']}")
+    lines += ["", f"[See every day](https://github.com/{USERNAME}/{USERNAME}/tree/profile-views)"]
+    return "\n".join(lines) + "\n"
+
+
 def main():
+    log_dir = Path(sys.argv[1])
+    log_file = log_dir / "views.csv"
+    if "--message" in sys.argv:
+        with log_file.open(newline="") as f:
+            print(message(list(csv.DictReader(f))), end="")
+        return
     total = fetch_total()
     print(f"Counter total: {total}")
     if "--check" in sys.argv:
         return
-    log_dir = Path(sys.argv[1])
-    log_file = log_dir / "views.csv"
     rows = []
     if log_file.exists():
         with log_file.open(newline="") as f:
