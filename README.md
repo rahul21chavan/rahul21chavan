@@ -1,0 +1,9 @@
+# Daily profile views
+
+Views of [my GitHub profile](https://github.com/rahul21chavan) per day, India time.
+Views are page loads, not unique people. The first row is the day counting began.
+If a daily reading is missed, its views are added to the next row.
+
+| Date | Views that day | Total |
+|---|---:|---:|
+| 2026-12-25 | 0 | 1134 |
