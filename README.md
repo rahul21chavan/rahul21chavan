@@ -22,6 +22,7 @@ Each one runs end to end on free tiers, has tests in CI, and comes with a live d
 
 | Project | What it does | Try it |
 |---|---|---|
+| **[Chat with Your Data (MCP app)](https://github.com/rahul21chavan/chat-with-your-data-mcp)** | Ask an AI assistant such as Claude about a database in plain English and get an interactive chart inside the chat. A Model Context Protocol server with an MCP Apps chart view: the assistant writes the SQL, and the server checks it, runs it read-only with time and size limits, and draws the result. Works with your own CSV or SQLite files, and the server needs no AI key. Released as v1.0.0. | [Live demo](https://chat-with-your-data-mcp.vercel.app) |
 | **[LLM Judge Eval](https://github.com/rahul21chavan/llm-as-judge-agentic-ai)** | Production-grade LLM-as-a-judge evaluation for RAG and Text-to-SQL. Pick any LLM as the judge, score each model 0 to 1 on faithfulness, answer relevancy, context precision and recall, correctness and SQL equivalence, rank models by RMSE or by head-to-head Elo, and get a production recommendation backed by quality gates and a bootstrap significance test. Web app, API server, CLI and Docker image. | [Live demo](https://llm-as-judge-agentic-ai.vercel.app) |
 | **[Voice to SQL](https://github.com/rahul21chavan/voice-to-sql)** | Ask a database out loud. Whisper (Groq), Gemini audio or the browser's speech engine transcribes the question, a deterministic clean-up fixes numbers and names, then intent, SQL generator and validator agents write safe read-only SQL that runs on SQLite in the browser, and the answer is read back to you. Released as v1.0.0 with a Docker image. | [Live demo](https://voice-to-sql.vercel.app) |
 | **[Agentic Text2SQL](https://github.com/rahul21chavan/agentic-text2sql)** | Five cooperating agents (intent, SQL generation, validation with self-repair, execution, summary) plus an LLM judge that grades free LLMs against 28 ground-truth questions and ranks them by RMSE. | [Live demo](https://agentic-text2sql.vercel.app) |
@@ -31,6 +32,7 @@ Each one runs end to end on free tiers, has tests in CI, and comes with a live d
 ## Areas of focus
 
 - **Agentic AI:** multi-agent pipelines with intent checks, validators, self-repair and refusal of unsafe requests
+- **MCP:** Model Context Protocol servers and apps that give AI assistants safe data access and interactive charts
 - **LLM evaluation:** LLM-as-a-judge metrics, ground-truth benchmarks, RMSE and Elo model ranking
 - **RAG:** chunking, embeddings, hybrid retrieval and grounded, cited answers
 - **Data engineering:** Python, SQL, PySpark, Databricks, Snowflake, ETL and cloud data platforms
@@ -40,7 +42,7 @@ Each one runs end to end on free tiers, has tests in CI, and comes with a live d
 
 **Languages:** Python · TypeScript · SQL
 
-**AI engineering:** LLMs · RAG · AI agents · LLM-as-a-judge · LangChain · Gemini · Groq · Whisper · Transformers.js · Ollama · Azure AI Foundry
+**AI engineering:** LLMs · RAG · AI agents · Model Context Protocol (MCP) · LLM-as-a-judge · LangChain · Gemini · Groq · Whisper · Transformers.js · Ollama · Azure AI Foundry
 
 **Machine learning:** LightGBM · scikit-learn · time-series forecasting · conformal prediction
 
