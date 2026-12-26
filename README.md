@@ -2,7 +2,7 @@
 
 I build data and AI systems that can be measured, not just demoed: agentic Text-to-SQL, retrieval-augmented generation (RAG), LLM-as-a-judge evaluation and forecasting, alongside data engineering work that moves legacy SAS and ETL to the cloud.
 
-📍 Mumbai, India · 🌐 [Portfolio](https://rahul21chavan.github.io) · 📄 [Resume](https://github.com/rahul21chavan/RAHUL_CHAVAN_RESUME) · 🏅 [Certifications](https://github.com/rahul21chavan/Certifications)
+📍 Mumbai, India · 🌐 [Portfolio](https://rahul21chavan.github.io) · 🤗 [Hugging Face](https://huggingface.co/rahul21chavan) · 📄 [Resume](https://github.com/rahul21chavan/RAHUL_CHAVAN_RESUME) · 🏅 [Certifications](https://github.com/rahul21chavan/Certifications)
 
 ![Profile views](https://komarev.com/ghpvc/?username=rahul21chavan&color=blue)
 
@@ -82,3 +82,4 @@ Each one runs end to end on free tiers, has tests in CI, and comes with a live d
 
 - Portfolio: [rahul21chavan.github.io](https://rahul21chavan.github.io)
 - GitHub: [@rahul21chavan](https://github.com/rahul21chavan)
+- Hugging Face: [@rahul21chavan](https://huggingface.co/rahul21chavan)
