@@ -6,6 +6,7 @@ If a daily reading is missed, its views are added to the next row.
 
 | Date | Views that day | Total |
 |---|---:|---:|
+| 2027-01-01 | 0 | 1154 |
 | 2026-12-31 | 0 | 1154 |
 | 2026-12-30 | 1 | 1154 |
 | 2026-12-29 | 1 | 1153 |
